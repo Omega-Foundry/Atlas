@@ -1,6 +1,10 @@
 # Omega Foundry · Atlas of Vana’diel
 
-Ten map previews across eight zones. Select a sheet for its 4096 × 4096 PNG. For offline browsing, open index.html with the maps and previews folders alongside it.
+Thank you, everyone, for all your suggestions! Check back for updates as we work toward the full in-game Atlas.
+
+For now, here are ten sample maps at 4096 × 4096 resolution. Select a map to open the full-size PNG, download it, and share it with friends!
+
+For offline browsing, open `index.html` with the `maps` and `previews` folders alongside it.
 
 | La Theine Plateau | Valkurm Dunes |
 |---|---|
